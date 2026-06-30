@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0164/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0164/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 羅天大醮設醮儀
+  date: '2015-08-29 00:12:09.714447'
+  source:
+    repository: kanripo
+    path: KR5b0164
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0164_000-ZTDZ.yaml, hash: 'sha256:ba12af43866dead9167002c16b640dbf6789ab65da4bb6152783d522ea625fb0'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0164_000-ZTDZ.markers.yaml, hash: 'sha256:2c6fb3f5b6e9c2a721b02f3283db1f79963242b309787a4570f3667d971d79de'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0164_SJB_000-090054c
+    span:
+    - body
+    - 0
+    - 2354
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:8bb70bbea24fd455967d13fec97f0cdd6aae2cb2e6f36cf0417c81538a06462f
